@@ -1,4 +1,3 @@
-
 O padrão de barril é uma prática comum em desenvolvimento TypeScript/JavaScript que envolve a criação de um arquivo `index.ts` em cada módulo/diretório contendo código TypeScript (`.ts`) ou TypeScript React (`.tsx`). Tudo o que está sendo exportado dentro desse módulo/diretório também é exportado no arquivo `index.ts`. Isso elimina a necessidade de adicionar o nome do arquivo no caminho de importação.
 
 ### Benefícios:
