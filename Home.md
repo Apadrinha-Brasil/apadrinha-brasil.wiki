@@ -1,1 +1,1 @@
-Welcome to the apadrinha-brasil wiki!
+Bem-vindo à página wiki do Apadrinha Brasil.
